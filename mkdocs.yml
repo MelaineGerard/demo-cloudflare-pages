@@ -1,0 +1,5 @@
+site_name: Mon Mini Blog
+nav:
+  - Accueil: index.md
+  - À propos: about.md
+theme: readthedocs
